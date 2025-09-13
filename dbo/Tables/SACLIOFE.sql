@@ -1,0 +1,10 @@
+CREATE TABLE [dbo].[SACLIOFE] (
+    [NumeroD] VARCHAR (10) NOT NULL,
+    [CodClie] VARCHAR (15) NOT NULL,
+    [CodSucu] VARCHAR (5)  NULL,
+    CONSTRAINT [SACLIOFE_IX0] PRIMARY KEY CLUSTERED ([NumeroD] ASC, [CodClie] ASC)
+);
+
+
+GO
+

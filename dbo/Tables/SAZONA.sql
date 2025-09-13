@@ -1,0 +1,24 @@
+CREATE TABLE [dbo].[SAZONA] (
+    [CodZona]   VARCHAR (10) NOT NULL,
+    [Descrip]   VARCHAR (40) NULL,
+    [Clase]     VARCHAR (10) NULL,
+    [Represent] VARCHAR (40) NULL,
+    [Activo]    SMALLINT     DEFAULT ((0)) NOT NULL,
+    CONSTRAINT [SAZONA_IX0] PRIMARY KEY CLUSTERED ([CodZona] ASC)
+);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [SAZONA_IX2]
+    ON [dbo].[SAZONA]([Clase] ASC);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [SAZONA_IX1]
+    ON [dbo].[SAZONA]([Descrip] ASC);
+
+
+GO
+

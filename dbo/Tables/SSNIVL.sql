@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SSNIVL] (
+    [CodNivl] INT          DEFAULT ((0)) NOT NULL,
+    [Descrip] VARCHAR (50) NOT NULL,
+    CONSTRAINT [SSNIVL_IX0] PRIMARY KEY CLUSTERED ([CodNivl] ASC)
+);
+
+
+GO
+

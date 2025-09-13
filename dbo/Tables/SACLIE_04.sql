@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SACLIE_04] (
+    [CodClie]  VARCHAR (15) NOT NULL,
+    [CodLinea] INT          NULL,
+    CONSTRAINT [SACLIE_04_IX0] PRIMARY KEY CLUSTERED ([CodClie] ASC)
+);
+
+
+GO
+

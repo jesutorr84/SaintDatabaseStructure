@@ -1,0 +1,13 @@
+CREATE FUNCTION [dbo].[FN_ADM_RETENCIONES]
+(@CODTAXS VARCHAR (10) NULL, @TIPORET INT NULL, @MONTO DECIMAL (28, 4) NULL)
+RETURNS VARCHAR (30)
+WITH ENCRYPTION
+AS
+BEGIN
+--The script body was encrypted and cannot be reproduced here.
+    RETURN NULL
+END
+
+
+GO
+

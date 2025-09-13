@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SACODBAR] (
+    [CodAlte] VARCHAR (25) NOT NULL,
+    [CodProd] VARCHAR (15) NOT NULL,
+    CONSTRAINT [SACODBAR_IX0] PRIMARY KEY CLUSTERED ([CodProd] ASC, [CodAlte] ASC)
+);
+
+
+GO
+

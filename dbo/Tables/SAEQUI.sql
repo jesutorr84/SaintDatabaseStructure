@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SAEQUI] (
+    [CodProd] VARCHAR (15) NOT NULL,
+    [CodAlte] VARCHAR (15) NOT NULL,
+    CONSTRAINT [SAEQUI_IX0] PRIMARY KEY CLUSTERED ([CodProd] ASC, [CodAlte] ASC)
+);
+
+
+GO
+

@@ -1,0 +1,10 @@
+CREATE TABLE [dbo].[SBDEFPM] (
+    [NDefAPP]     INT          IDENTITY (1, 1) NOT NULL,
+    [Descripcion] VARCHAR (70) NOT NULL,
+    [Entidad]     VARCHAR (70) NOT NULL,
+    CONSTRAINT [SBDEFPM_IX0] PRIMARY KEY CLUSTERED ([NDefAPP] ASC)
+);
+
+
+GO
+

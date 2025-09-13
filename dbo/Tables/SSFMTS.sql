@@ -1,0 +1,10 @@
+CREATE TABLE [dbo].[SSFMTS] (
+    [FmtNro] INT          DEFAULT ((0)) NOT NULL,
+    [FmtTit] VARCHAR (70) NULL,
+    [FmtNme] VARCHAR (70) NULL,
+    CONSTRAINT [SSFMTS_IX0] PRIMARY KEY CLUSTERED ([FmtNro] ASC)
+);
+
+
+GO
+

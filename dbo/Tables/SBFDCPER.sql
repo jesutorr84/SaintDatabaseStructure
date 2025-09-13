@@ -1,0 +1,16 @@
+CREATE TABLE [dbo].[SBFDCPER] (
+    [NroUnico] INT             IDENTITY (1, 1) NOT NULL,
+    [Periodo]  VARCHAR (7)     NOT NULL,
+    [SaldoA]   DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    CONSTRAINT [SBFDCPER_IX0] PRIMARY KEY CLUSTERED ([NroUnico] ASC)
+);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [SBFDCPER_IX1]
+    ON [dbo].[SBFDCPER]([Periodo] ASC);
+
+
+GO
+

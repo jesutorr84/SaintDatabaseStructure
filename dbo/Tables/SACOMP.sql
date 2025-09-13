@@ -1,0 +1,108 @@
+CREATE TABLE [dbo].[SACOMP] (
+    [CodSucu]     VARCHAR (5)     NOT NULL,
+    [TipoCom]     VARCHAR (1)     NOT NULL,
+    [NumeroD]     VARCHAR (20)    NOT NULL,
+    [CodProv]     VARCHAR (15)    NOT NULL,
+    [NroUnico]    INT             IDENTITY (1, 1) NOT NULL,
+    [NroCtrol]    VARCHAR (20)    NULL,
+    [CodEsta]     VARCHAR (10)    NULL,
+    [CodUsua]     VARCHAR (10)    NULL,
+    [Signo]       SMALLINT        DEFAULT ((0)) NOT NULL,
+    [FechaT]      DATETIME        NULL,
+    [OTipo]       VARCHAR (1)     NULL,
+    [ONumero]     VARCHAR (20)    NULL,
+    [NumeroP]     VARCHAR (20)    NULL,
+    [NumeroE]     VARCHAR (20)    NULL,
+    [NumeroC]     VARCHAR (20)    NULL,
+    [NumeroN]     VARCHAR (20)    NULL,
+    [NumeroR]     VARCHAR (20)    NULL,
+    [TipoSus]     SMALLINT        DEFAULT ((0)) NOT NULL,
+    [TipoTraE]    SMALLINT        DEFAULT ((0)) NOT NULL,
+    [NroEstable]  VARCHAR (10)    NULL,
+    [PtoEmision]  VARCHAR (10)    NULL,
+    [AutSRI]      VARCHAR (80)    NULL,
+    [FechaP]      VARCHAR (40)    NULL,
+    [Moneda]      VARCHAR (5)     NULL,
+    [Factor]      DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MontoMEx]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CodUbic]     VARCHAR (10)    NULL,
+    [Descrip]     VARCHAR (60)    NULL,
+    [Direc1]      VARCHAR (60)    NULL,
+    [Direc2]      VARCHAR (60)    NULL,
+    [ZipCode]     VARCHAR (20)    NULL,
+    [Telef]       VARCHAR (30)    NULL,
+    [ID3]         VARCHAR (25)    NULL,
+    [Monto]       DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [OtrosC]      DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoTax]      DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [Fletes]      DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [TGravable]   DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [TGravable0]  DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [TExento]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [DesctoP]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [RetenIVA]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [FechaI]      DATETIME        NULL,
+    [FechaR]      DATETIME        NULL,
+    [FechaE]      DATETIME        NULL,
+    [FechaV]      DATETIME        NULL,
+    [CancelI]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CancelE]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CancelT]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CancelC]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CancelA]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [CancelG]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoTotal]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [Contado]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [Credito]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [SaldoAct]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoPagos]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoNCredito] DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoNDebito]  DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [Descto1]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoInt1]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [Descto2]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoInt2]     DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [MtoFinanc]   DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [DetalChq]    VARCHAR (40)    NULL,
+    [TotalPrd]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [TotalSrv]    DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [OrdenC]      VARCHAR (30)    NULL,
+    [CodOper]     VARCHAR (10)    NULL,
+    [NGiros]      INT             DEFAULT ((0)) NOT NULL,
+    [NMeses]      INT             DEFAULT ((0)) NOT NULL,
+    [Notas1]      VARCHAR (60)    NULL,
+    [Notas2]      VARCHAR (60)    NULL,
+    [Notas3]      VARCHAR (60)    NULL,
+    [Notas4]      VARCHAR (60)    NULL,
+    [Notas5]      VARCHAR (60)    NULL,
+    [Notas6]      VARCHAR (60)    NULL,
+    [Notas7]      VARCHAR (60)    NULL,
+    [Notas8]      VARCHAR (60)    NULL,
+    [Notas9]      VARCHAR (60)    NULL,
+    [Notas10]     VARCHAR (60)    NULL,
+    [FromTran]    INT             DEFAULT ((0)) NOT NULL,
+    [CodTarj]     VARCHAR (10)    NULL,
+    [EstablReten] VARCHAR (10)    NULL,
+    [FecCadReten] DATETIME        NULL,
+    [AutSRIReten] VARCHAR (10)    NULL,
+    [Status]      VARCHAR (2)     NULL,
+    [TipoTra]     VARCHAR (2)     NULL,
+    CONSTRAINT [SACOMP_IX0] PRIMARY KEY CLUSTERED ([CodSucu] ASC, [CodProv] ASC, [TipoCom] ASC, [NumeroD] ASC)
+);
+
+
+GO
+
+CREATE TRIGGER [dbo].[TR_ADM_INSERTDOCUMENTOCOMPRA]
+    ON [dbo].[SACOMP]
+    WITH ENCRYPTION
+    AFTER INSERT
+    AS 
+BEGIN
+--The script body was encrypted and cannot be reproduced here.
+    RETURN
+END
+
+
+GO
+

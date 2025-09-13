@@ -1,0 +1,11 @@
+CREATE TABLE [dbo].[SATAXPRD] (
+    [CodProd] VARCHAR (15)    NOT NULL,
+    [CodTaxs] VARCHAR (10)    NOT NULL,
+    [Monto]   DECIMAL (28, 4) DEFAULT ((0)) NOT NULL,
+    [EsPorct] SMALLINT        DEFAULT ((0)) NOT NULL,
+    CONSTRAINT [SATAXPRD_IX0] PRIMARY KEY CLUSTERED ([CodProd] ASC, [CodTaxs] ASC)
+);
+
+
+GO
+

@@ -1,0 +1,13 @@
+CREATE FUNCTION [dbo].[FN_ADM_PRICEINDEX]
+(@TIPO INT NULL, @CODIGO VARCHAR (15) NULL, @PRECIO DECIMAL (28, 3) NULL)
+RETURNS INT
+WITH ENCRYPTION
+AS
+BEGIN
+--The script body was encrypted and cannot be reproduced here.
+    RETURN NULL
+END
+
+
+GO
+

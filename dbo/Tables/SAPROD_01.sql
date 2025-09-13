@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SAPROD_01] (
+    [CodProd]    VARCHAR (15)    NOT NULL,
+    [Costo_Prov] DECIMAL (28, 3) NULL,
+    CONSTRAINT [SAPROD_01_IX0] PRIMARY KEY CLUSTERED ([CodProd] ASC)
+);
+
+
+GO
+

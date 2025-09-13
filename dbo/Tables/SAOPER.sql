@@ -1,0 +1,25 @@
+CREATE TABLE [dbo].[SAOPER] (
+    [CodOper] VARCHAR (10) NOT NULL,
+    [Descrip] VARCHAR (40) NULL,
+    [Clase]   VARCHAR (10) NULL,
+    [TipoOpe] INT          DEFAULT ((0)) NOT NULL,
+    [Rango]   VARCHAR (80) NULL,
+    [Activo]  SMALLINT     DEFAULT ((0)) NOT NULL,
+    CONSTRAINT [SAOPER_IX0] PRIMARY KEY CLUSTERED ([CodOper] ASC)
+);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [SAOPER_IX2]
+    ON [dbo].[SAOPER]([Clase] ASC);
+
+
+GO
+
+CREATE NONCLUSTERED INDEX [SAOPER_IX1]
+    ON [dbo].[SAOPER]([Descrip] ASC);
+
+
+GO
+

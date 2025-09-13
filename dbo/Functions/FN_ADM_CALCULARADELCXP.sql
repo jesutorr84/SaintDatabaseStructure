@@ -1,0 +1,13 @@
+CREATE FUNCTION [dbo].[FN_ADM_CALCULARADELCXP]
+(@CODIGO VARCHAR (20) NULL, @FECHAE DATETIME NULL)
+RETURNS DECIMAL (28, 3)
+WITH ENCRYPTION
+AS
+BEGIN
+--The script body was encrypted and cannot be reproduced here.
+    RETURN NULL
+END
+
+
+GO
+

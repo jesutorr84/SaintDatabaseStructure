@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[SACLICNV] (
+    [CodConv] VARCHAR (10) NOT NULL,
+    [CodClie] VARCHAR (15) NOT NULL,
+    CONSTRAINT [SACLICNV_IX0] PRIMARY KEY CLUSTERED ([CodConv] ASC, [CodClie] ASC)
+);
+
+
+GO
+
